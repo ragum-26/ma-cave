@@ -1,4 +1,5 @@
 {
-  "version": "3.8",
-  "nouveautes": "- Ordinateur : toute la cave tient dans la fenêtre, le frigo reste entier quand tu changes d’étage\n- Bouteilles plus vraies : forme, verre, capsule, et la photo de la vraie étiquette si tu la mets\n- Une croix pour fermer chaque menu\n- Tes vins ne changent pas"
+  "version": "4.0",
+  "pages": "4.0",
+  "nouveautes": "- Toutes les photos d’étiquettes d’un coup : l’appli reconnaît le vin et cadre l’étiquette\n- Page Ma cave : plus aucun défilement sur ordinateur, et toucher un étage du frigo t’emmène sur l’étage\n- PC : les prochaines mises à jour s’installent toutes seules, sans changer Ma-cave.exe\n- Tes vins ne changent pas"
 }

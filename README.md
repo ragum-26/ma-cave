@@ -16,16 +16,16 @@ Appli pour gérer sa cave, sur iPhone, Windows et Android. Elle marche sans inte
 Dans l'appli : **Réglages > Vérifier les mises à jour**. Fais d'abord une sauvegarde.
 
 - **iPhone :** rien à faire, l'appli se met à jour toute seule.
-- **PC :** ferme l'appli, puis remplace l'ancien `Ma-cave.exe` par le nouveau.
+- **PC :** « Installer maintenant ». Le fichier `Ma-cave.exe` ne change pas (à partir de la 4.0).
 - **Android :** ouvre le fichier téléchargé, il s'installe par-dessus. Pas besoin de désinstaller l'ancienne.
 
 Sur Android 10 et plus, l'appli garde une copie de la cave dans Téléchargements > Ma cave a vin. Après une réinstallation, touche « Retrouver ma cave » et choisis la copie la plus récente.
 
 ## Vérifier le fichier (facultatif)
 
-Empreintes SHA-256 de la version 3.8 :
+Empreintes SHA-256 de la version 4.0 :
 
-- `Ma-cave.exe` : `72102b6e7d778509d6855f8f91ba71a81d677499b481864122c656c333ff96f5`
-- `Ma-cave-Android.apk` : `a45d59f05f98c499144453eedb3fab2be7a80e5f81dc4c4c0415497cb0b40d57`
+- `Ma-cave.exe` : `b4bbe705fbb47588d8700f6ec2eedcebb5a848ba73e4b363a6f65cef79ae1a36`
+- `Ma-cave-Android.apk` : `e0351756fcf42f60a0cd77903af9703a8884202b08dc8d696c39e0af1cdee605`
 
 Sur Windows : `certutil -hashfile Ma-cave.exe SHA256`
