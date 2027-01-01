@@ -49,6 +49,6 @@ window.services = (() => {
 // Lecture d'étiquette sur l'appareil (PaddleOCR), dans un fil séparé pour garder l'appli fluide
 window.lecteur = (() => {
   let w, n = 0; const f = {};
-  const lance = () => { if (w) return; w = new Worker("ocr/lecteur.js", { type: "module" }); w.onmessage = e => { const x = f[e.data.id]; delete f[e.data.id]; e.data.erreur ? x?.[1](new Error(e.data.erreur)) : x?.[0](e.data.texte); }; w.onerror = e => { w = null; for (const k in f) { f[k][1](new Error(e.message || "lecteur")); delete f[k]; } }; };
-  return async (blob, stop) => { lance(); const t = await new Promise((ok, no) => { const id = ++n; f[id] = [ok, no]; stop.addEventListener("abort", () => no({ code: "cancelled" })); w.postMessage({ id, blob }); }); return window.VINS.lire(t); };
+  const lance = () => { if (w) return; w = new Worker("ocr/lecteur.js", { type: "module" }); w.onmessage = e => { const x = f[e.data.id]; delete f[e.data.id]; e.data.erreur ? x?.[1](new Error(e.data.erreur)) : x?.[0](e.data); }; w.onerror = e => { w = null; for (const k in f) { f[k][1](new Error(e.message || "lecteur")); delete f[k]; } }; };
+  return async (blob, stop) => { lance(); const t = await new Promise((ok, no) => { const id = ++n; f[id] = [ok, no]; stop.addEventListener("abort", () => no({ code: "cancelled" })); w.postMessage({ id, blob }); }); return { ...window.VINS.lire(t.texte), texte: t.texte, boites: t.boites || [], l: t.l, h: t.h }; };
 })();

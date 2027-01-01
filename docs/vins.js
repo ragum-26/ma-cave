@@ -30,5 +30,11 @@ window.VINS = (() => {
     const bruit=/GRAND CRU|APPELLATION|CONTR[OÔ]L|PRODUIT|PRODUCT|MIS EN|BOUTEILLE|VIN DE|GRAND VIN|ALC|VOL|[0-9]{2}\s?CL|ML\b|^ANN[ÉE]E|FRANCE$/i, titre = lignes.filter(l => !bruit.test(l) && !/^\d+$/.test(l)).sort((a, b) => (/ch[âa]teau|domaine|clos|mas |maison|cave/i.test(b) ? 1 : 0) - (/ch[âa]teau|domaine|clos|mas |maison|cave/i.test(a) ? 1 : 0))[0] || "";
     return { dom, app, titre, annees: [...new Set(y)], lignes, region: i?.[0] || "", color: /ros[ée]/.test(x) ? "Rosé" : /\bbrut\b|cr[ée]mant/.test(x) ? "Effervescent" : /\bblanc\b/.test(x) && i?.[1] !== "Effervescent" ? "Blanc" : i?.[1] || "" };
   }
-  return { A, D, lire };
+  // Ressemblance entre un texte lu et un vin de la cave
+  function ressemble(texte, b) {
+    const t = net(texte), c = coeur(b.domain || ""), d = c.length >= 4 ? score(t, c) : 0, q = net(b.cuvee || ""), u = q.length >= 4 && !/^(PREMIER|GRAND|CRU|CLASSE|DE|DES|GRAUES|UIN|UIEILLES|UIGNES|RARE|BRUT|RESERUE)+$/.test(q) ? score(t, q) : 0, a = net(b.app || ""), p = a.length >= 4 ? score(t, a) : 0;
+    const ans = [...texte.matchAll(/(?<!\d)((?:19|20)\s?\d\s?\d)(?!\d)/g)].map(m => +m[1].replace(/\s/g, "")), an = b.year && ans.includes(+b.year) ? 1 : ans.length && b.year ? -1 : 0;
+    return { ok: d >= .78 || u >= .88 && q.length >= 7 || p >= .9 && an > 0, nom: Math.max(d, u >= .88 ? .8 : 0), an, n: d * 6 + (u > .8 ? u * 3 : 0) + (p > .8 ? p * 2 : 0) + an * 3 };
+  }
+  return { A, D, lire, ressemble };
 })();
