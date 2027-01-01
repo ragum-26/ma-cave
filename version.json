@@ -1,5 +1,5 @@
 {
-  "version": "4.1",
-  "pages": "4.1",
-  "nouveautes": "- Bouteille sortie par erreur : bouton Remettre dans Chiffres, Entrées et sorties\n- Récupérer un seul vin depuis une sauvegarde, sans toucher au reste\n- Supprimer demande une confirmation\n- Tes vins ne changent pas"
+  "version": "5.0",
+  "pages": "5.0",
+  "nouveautes": "- Déplacer une bouteille : glisse-la sur un étage ou une couche, ou choisis sa place dans « Où la mettre ? »\n- Étages à gauche, couches à droite, étiquettes comme en 3D\n- Chiffres en cartes, boutons au-dessus du frigo\n- Bouton Mise à jour sur la page Ma cave\n- Tes vins ne changent pas"
 }
