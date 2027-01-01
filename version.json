@@ -1,4 +1,4 @@
 {
-  "version": "3.4",
-  "nouveautes": "- Avis de critiques et meilleure année pour chaque vin\n- Calendrier, menu, réservations, carte des millésimes\n- Bouton « Vérifier les mises à jour »"
+  "version": "3.5",
+  "nouveautes": "- PC : Edge ne connecte plus ton compte dans la fenêtre de l’appli\n- PC : les données ne répondent plus qu’à la fenêtre de l’appli\n- Tes vins ne changent pas"
 }
