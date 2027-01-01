@@ -1,4 +1,4 @@
 {
-  "version": "3.5",
-  "nouveautes": "- PC : Edge ne connecte plus ton compte dans la fenêtre de l’appli\n- PC : les données ne répondent plus qu’à la fenêtre de l’appli\n- Tes vins ne changent pas"
+  "version": "3.6",
+  "nouveautes": "- Android : copie automatique de la cave après chaque changement, gardée même si l’appli est désinstallée\n- Bouton « Retrouver ma cave » quand l’appli est vide\n- Tes vins ne changent pas"
 }
