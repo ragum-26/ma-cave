@@ -16,18 +16,20 @@ window.services = (() => {
   async function echange(remplace) {
     if (!relie()) return; if (occupe) { encore = true; return; } occupe = true;
     try { do { encore = false; const a = { ...S.att }, r = await envoyer({ maj: a, seq: S.seq, epo: S.epo, remplace: !!remplace }); remplace = false;
+      // Programme reparti de zéro alors que la fenêtre a encore les vins : elle les lui rend
+      if (PC && r.tout && S.epo && S.epo !== r.epo && Object.keys(r.docs || {}).every(k => k in a) && Object.keys(S.docs).length > Object.keys(r.docs || {}).length) { S.att = { ...S.docs, ...S.att }; S.seq = r.seq; S.epo = r.epo; garder(); encore = true; continue; }
       for (const k in a) if (JSON.stringify(S.att[k]) === JSON.stringify(a[k])) delete S.att[k];
       if (r.tout) S.docs = Object.fromEntries(Object.entries(S.att).filter(x => x[1] !== null));
       let change = r.tout; for (const [k, d] of Object.entries(r.docs || {})) { if (k in S.att) continue; if (JSON.stringify(S.docs[k] ?? null) === JSON.stringify(d)) continue; change = true; d === null ? delete S.docs[k] : S.docs[k] = d; }
-      const bouge = S.seq !== r.seq || S.epo !== r.epo; S.seq = r.seq; S.epo = r.epo; if (!PC && (bouge || Object.keys(a).length)) garder(); if (change) { vue(S.docs); window.filet?.(); } } while (encore);
+      const bouge = S.seq !== r.seq || S.epo !== r.epo; S.seq = r.seq; S.epo = r.epo; if (bouge || Object.keys(a).length) garder(); if (change) { vue(S.docs); window.filet?.(); } } while (encore);
       avis(true, S.lien ? "Reliée à l’ordinateur" : ""); return true;
-    } catch { avis(!PC, S.lien ? "Ordinateur introuvable, tout est gardé ici" : ""); return false; } finally { occupe = false; }
+    } catch { avis(true, PC ? "Enregistrée dans cette fenêtre. Relance Ma-cave.exe quand tu peux." : S.lien ? "Ordinateur introuvable, tout est gardé ici" : ""); return false; } finally { occupe = false; }
   }
-  function changer(id, d) { if (d === null) delete S.docs[id]; else S.docs[id] = d; if (relie()) S.att[id] = d; if (!PC) avis(garder(), S.lien ? "Reliée à l’ordinateur" : ""); clearTimeout(changer.t); changer.t = setTimeout(echange, 60); window.filet?.(); }
+  function changer(id, d) { if (d === null) delete S.docs[id]; else S.docs[id] = d; if (relie()) S.att[id] = d; if (PC) garder(); else avis(garder(), S.lien ? "Reliée à l’ordinateur" : ""); clearTimeout(changer.t); changer.t = setTimeout(echange, 60); window.filet?.(); }
   return {
     PC, tel: !!N, web: WEB, fini: () => file, relie: () => !!S.lien,
     async ouvrir(a, v) { avis = a; vue = v;
-      if (PC) { if (!await echange()) throw 0; addEventListener("pagehide", () => navigator.sendBeacon("/fin")); }
+      if (PC) { let s; try { s = await base("readonly", c => c.get("cave")); } catch {} if (s) try { S = { ...S, ...JSON.parse(s), lien: null }; } catch {} pret = true; if (!await echange() && !s) { pret = false; throw 0; } navigator.serviceWorker?.register("/pc-sw.js").catch(() => {}); addEventListener("pagehide", () => navigator.sendBeacon("/fin")); }
       else { const s = N ? N.lire() : await base("readonly", c => c.get("cave")); if (s) S = { ...S, ...JSON.parse(s) }; }
       pret = true;
       setInterval(() => echange(), PC ? 2500 : 4000); document.addEventListener("visibilitychange", () => document.hidden || echange()); setTimeout(echange, 300); return S.docs; },

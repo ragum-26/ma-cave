@@ -23,9 +23,9 @@ Sur Android 10 et plus, l'appli garde une copie de la cave dans Téléchargement
 
 ## Vérifier le fichier (facultatif)
 
-Empreintes SHA-256 de la version 3.6 :
+Empreintes SHA-256 de la version 3.7 :
 
-- `Ma-cave.exe` : `591dd15224b709c2982ea4a7492344fe24dd87deddcfdd8abe69fffb061e9c98`
-- `Ma-cave-Android.apk` : `8c02aac26203402069c80113b3cd772242e0dac1f5c79228af6b0a4c2e107b19`
+- `Ma-cave.exe` : `09f9d252e20853bcfde61fa75903c0d55b88421058628b9cc654a458a9fc3bce`
+- `Ma-cave-Android.apk` : `c90185b541699d9a7b95da413c90e85d13d2edcfa3ae758b85c50800056d080d`
 
 Sur Windows : `certutil -hashfile Ma-cave.exe SHA256`

@@ -1,4 +1,4 @@
 {
-  "version": "3.6",
-  "nouveautes": "- Android : copie automatique de la cave après chaque changement, gardée même si l’appli est désinstallée\n- Bouton « Retrouver ma cave » quand l’appli est vide\n- Tes vins ne changent pas"
+  "version": "3.7",
+  "nouveautes": "- PC : l’appli ne se coupe plus quand la fenêtre est en veille\n- PC : si le programme est arrêté, la fenêtre continue et garde tout, puis enregistre à la relance\n- Tes vins ne changent pas"
 }
