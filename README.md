@@ -4,9 +4,10 @@ Appli pour gérer sa cave, sur iPhone, Windows et Android. Elle marche sans inte
 
 ## Télécharger
 
-**Sur téléphone, iPhone ou Android, ouvre ce lien et suis les étapes : [ragum-26.github.io/ma-cave](https://ragum-26.github.io/ma-cave/)**
+**Sur iPhone, Android ou PC, ouvre ce lien et suis les étapes : [ragum-26.github.io/ma-cave](https://ragum-26.github.io/ma-cave/)**
 
-- **PC (Windows 10 ou 11) :** [Ma-cave-PC.zip](https://github.com/ragum-26/ma-cave/raw/main/Ma-cave-PC.zip)
+- **PC, sans fichier à installer (conseillé) :** ouvre le même lien dans Edge ou Chrome, puis « Installer »
+- **PC, programme (Windows 10 ou 11) :** [Ma-cave-PC.zip](https://github.com/ragum-26/ma-cave/raw/main/Ma-cave-PC.zip)
 - **iPhone :** ouvre [ragum-26.github.io/ma-cave](https://ragum-26.github.io/ma-cave/) dans Safari, puis Partager > Sur l'écran d'accueil
 - **Android 8 ou plus récent :** [Ma-cave-Android.apk](https://github.com/ragum-26/ma-cave/raw/main/Ma-cave-Android.apk)
 
