@@ -1,4 +1,4 @@
 {
-  "version": "3.7",
-  "nouveautes": "- PC : l’appli ne se coupe plus quand la fenêtre est en veille\n- PC : si le programme est arrêté, la fenêtre continue et garde tout, puis enregistre à la relance\n- Tes vins ne changent pas"
+  "version": "3.8",
+  "nouveautes": "- Ordinateur : toute la cave tient dans la fenêtre, le frigo reste entier quand tu changes d’étage\n- Bouteilles plus vraies : forme, verre, capsule, et la photo de la vraie étiquette si tu la mets\n- Une croix pour fermer chaque menu\n- Tes vins ne changent pas"
 }
