@@ -1,16 +1,18 @@
 # Ma cave à vin
 
-Appli pour gérer sa cave, sur Windows et Android. Elle marche sans internet et les vins restent sur tes appareils.
+Appli pour gérer sa cave, sur iPhone, Windows et Android. Elle marche sans internet et les vins restent sur tes appareils.
 
 ## Télécharger
 
 - **PC (Windows 10 ou 11) :** [Ma-cave-PC.zip](https://github.com/ragum-26/ma-cave/raw/main/Ma-cave-PC.zip)
+- **iPhone :** ouvre [ragum-26.github.io/ma-cave](https://ragum-26.github.io/ma-cave/) dans Safari, puis Partager > Sur l'écran d'accueil
 - **Android 8 ou plus récent :** [Ma-cave-Android.apk](https://github.com/ragum-26/ma-cave/raw/main/Ma-cave-Android.apk)
 
 ## Mettre à jour
 
 Dans l'appli : **Réglages > Vérifier les mises à jour**. Fais d'abord une sauvegarde.
 
+- **iPhone :** rien à faire, l'appli se met à jour toute seule.
 - **PC :** ferme l'appli, puis remplace l'ancien `Ma-cave.exe` par le nouveau.
 - **Android :** ouvre le fichier téléchargé, il s'installe par-dessus. Pas besoin de désinstaller l'ancienne.
 
