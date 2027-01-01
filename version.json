@@ -1,5 +1,5 @@
 {
-  "version": "4.0",
-  "pages": "4.0",
-  "nouveautes": "- Toutes les photos d’étiquettes d’un coup : l’appli reconnaît le vin et cadre l’étiquette\n- Page Ma cave : plus aucun défilement sur ordinateur, et toucher un étage du frigo t’emmène sur l’étage\n- PC : les prochaines mises à jour s’installent toutes seules, sans changer Ma-cave.exe\n- Tes vins ne changent pas"
+  "version": "4.1",
+  "pages": "4.1",
+  "nouveautes": "- Bouteille sortie par erreur : bouton Remettre dans Chiffres, Entrées et sorties\n- Récupérer un seul vin depuis une sauvegarde, sans toucher au reste\n- Supprimer demande une confirmation\n- Tes vins ne changent pas"
 }
